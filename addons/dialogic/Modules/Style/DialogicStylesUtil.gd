@@ -22,7 +22,6 @@ static func build_style_directory() -> void:
 	for style_path in styles:
 		if not ResourceLoader.exists(style_path):
 			continue
-		# TODO this is bad
 		var resource: DialogicStyle = load(style_path)
 		style_directory[resource.name] = style_path
 
