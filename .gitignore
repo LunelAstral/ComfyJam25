@@ -1,3 +1,9 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+addons/Todo_Manager/
+
+CONTRIBUTING.md
+
+LICENSE
