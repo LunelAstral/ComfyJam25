@@ -1,0 +1,42 @@
+[gd_scene load_steps=8 format=3 uid="uid://cm8gsqebk77by"]
+
+[ext_resource type="Texture2D" uid="uid://b7jqk23dm152k" path="res://assets/sprites/characters/lunel.png" id="1_bnpeo"]
+[ext_resource type="Script" uid="uid://vu8nyved14t8" path="res://scenes/entities/npcs/lunel.gd" id="1_vgxpl"]
+[ext_resource type="Script" uid="uid://dwnsjkg0hiakl" path="res://mechanics/components/component_dialog.gd" id="2_vgxpl"]
+[ext_resource type="Resource" uid="uid://iec6fkg7g6uc" path="res://mechanics/dialogic/timelines/some_dude.dtl" id="4_s8wgy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s8wgy"]
+atlas = ExtResource("1_bnpeo")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wg6ki"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s8wgy")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hr421"]
+radius = 32.0
+
+[node name="Lunel" type="Node2D"]
+script = ExtResource("1_vgxpl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_wg6ki")
+
+[node name="Dialog" type="Node" parent="."]
+script = ExtResource("2_vgxpl")
+dialog = ExtResource("4_s8wgy")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_hr421")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_body_exited"]

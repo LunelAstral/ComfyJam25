@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0yqo0hhdbyvr"
-path="res://.godot/imported/lil_red.png-ed3f52b89b86564f7b4d834a1bc4442c.ctex"
+uid="uid://b7jqk23dm152k"
+path="res://.godot/imported/lunel.png-6b20b8b13e1b05f4f47ba9bc818af13c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/lil_red.png"
-dest_files=["res://.godot/imported/lil_red.png-ed3f52b89b86564f7b4d834a1bc4442c.ctex"]
+source_file="res://assets/sprites/characters/lunel.png"
+dest_files=["res://.godot/imported/lunel.png-6b20b8b13e1b05f4f47ba9bc818af13c.ctex"]
 
 [params]
 

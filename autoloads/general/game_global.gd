@@ -1,6 +1,10 @@
 ## The actual Global containing all of the game's core information.
 extends Node
 
+#region Declarations
+var paused : bool = false
+#endregion
+
 #region Built-Ins
 func _ready() -> void:
 	pass
